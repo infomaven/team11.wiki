@@ -1,6 +1,3 @@
-##Team11 wiki!##
-
-
 ### How to use git as a group-###
 
 I've found the easiest way for me to access and work on the git remote that Nadine created, is to clone it then create a new branch for making changes.  Then I create a pull request for her to include these changes and merge them into the master branch.
