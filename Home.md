@@ -3,7 +3,7 @@
 
 ### How to use git as a group-###
 
-I've found the easiest way for me to access and work on the git remote that Nadine created, is to clone it in my desktop using the tab at the right of the page (toward the bottom) but there are other ways.  After that I created a new branch and am making changes on my branch.  I will now create a pull request for her to include these changes (creation of this wiki) by merging them into the master branch.
+I've found the easiest way for me to access and work on the git remote that Nadine created, is to clone it then create a new branch for making changes.  Then I create a pull request for her to include these changes and merge them into the master branch.
 
 So, 
 
